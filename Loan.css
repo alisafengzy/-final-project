@@ -1,0 +1,780 @@
+/* About page */
+
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body{
+    margin : 0px;
+    background: #F3E6DF;
+}
+
+.grid-container {
+    min-height: 100vh;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    grid-template-rows: 120px 1fr 75px;
+
+    position: relative;
+}
+
+header {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header, #external-Links, footer{
+    grid-column : 1/-1;
+}
+
+header, #external-Links, footer{
+    background : #F3E6DF;
+}
+
+nav{
+    border : solid 0px gray;
+    width: 100%;
+}
+
+nav ul{
+    border : solid 0px pink;
+
+    list-style : none;
+    padding : 0px;
+    margin : 0px;
+
+    display : flex;
+    justify-content: center;
+}
+
+.title {
+    position: absolute;
+    left: 30px;
+    top: 50%;
+
+    display: flex;
+    align-items: center;
+
+    font-family: "Inria Serif", serif;
+    font-size: 26pt;
+    font-weight: bold;
+    color: white;
+}
+
+.title img {
+    width: auto;
+    height: 80px;
+}
+
+nav ul li{
+    min-width : 100px;
+    display : flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul li a:link{
+    font-family: "Inria Serif", serif;
+    text-decoration : none;
+    color : black;
+    font-size : 14pt;
+}
+
+nav ul li a:visited {
+    color: pink;
+}
+
+/* Vision */
+
+#vision{
+    grid-column : 1/-1;
+    display : grid;
+    grid-template-columns : 40% 60%;
+    align-items : center;
+    background : #F3E6DF;
+    padding : 30px;
+}
+
+#vision img{
+    width : 100%;
+    min-width: 400px;
+    max-width: 600px;
+    height : auto;
+}
+
+
+#Loan{
+    width : 300px;
+    height : 65px;
+    background : #E8C5C5;
+    color : black;
+    border : solid 1px #777777;
+    border-radius : 20px;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    font-family : "Inter", sans-serif;
+    font-size : 14pt;
+    font-style : italic;
+    margin-top : 60px;
+    align-self : center;
+    text-decoration: none;
+}
+
+/* Main */
+
+main{
+    grid-column : 1/-1;
+    position : relative;
+    min-height : 100vh;
+    padding : 40px;
+    display: block;
+}
+
+#使命{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-items: center;
+
+}
+
+#text h2{
+    font-family : "Inria Serif", serif;
+}
+
+#text p{
+    font-family : "Inter", sans-serif;
+    width : 90%;
+
+}
+
+
+#mission-image img{
+    width : 100%;
+}
+
+
+/* Footer */
+
+footer{
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inria Serif", serif;
+}
+
+footer ul{
+    list-style : none;
+    padding : 0px;
+    margin : 0px;
+
+    display : flex;
+    justify-content: center;
+}
+
+footer ul li{
+    min-width : 100px;
+    text-align : center;
+}
+
+footer a:link{
+    color : black;
+    text-decoration: none;
+}
+
+footer a:visited {
+    color: pink;
+}
+
+
+/* Loan page */
+
+#loan-hero {
+    grid-column: 1/-1;
+
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-items: center;
+
+    padding: 40px;
+    padding-left: 0;
+}
+
+
+#loan-hero img {
+    width: 100%;
+}
+
+
+/* Loan Information */
+
+#loan-information {
+    grid-column: 1/-1;
+    padding: 40px;
+    text-align: center;
+}
+
+#loan-information h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 28pt;
+}
+
+#loan-information div {
+    display: inline-block;
+    width: 25%;
+    margin: 15px;
+    padding: 20px;
+    background: #E8C5C5;
+}
+
+#loan-information h2 {
+    font-family: "Inria Serif", serif;
+}
+
+#loan-information p {
+    font-family: "Inter", sans-serif;
+}
+
+
+/* Loan Contact */
+
+#loan-contact {
+    grid-column: 1/-1;
+    background: #E8C5C5;
+    padding: 50px;
+    text-align: center;
+}
+
+#loan-contact h1 {
+    font-family: "Inria Serif", serif;
+}
+
+#loan-contact p {
+    font-family: "Inter", sans-serif;
+}
+/*email*/
+#email {
+    grid-column: 1/-1;
+
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+
+    padding: 40px;
+}
+
+#email-content {
+    padding: 40px;
+}
+
+#email-content h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 32pt;
+}
+
+#email-content p {
+    font-family: "Inter", sans-serif;
+    font-size: 16pt;
+    color: #888888;
+    width: 90%;
+}
+
+
+
+#email img {
+    width: 100%;
+}
+
+/* Contact Us */
+
+#contact-us {
+    grid-column: 1/-1;
+    background: #E8C5C5;
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#contact-content {
+    max-width: 750px;
+}
+
+#contact-content h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 32pt;
+}
+
+#contact-content h2 {
+    font-family: "Inria Serif", serif;
+}
+
+#contact-content p {
+    font-family: "Inter", sans-serif;
+    font-size: 14pt;
+    line-height: 1.8;
+}
+
+#contact-content h3 {
+    font-family: "Inria Serif", serif;
+}
+
+#contact-content a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 180px;
+    height: 50px;
+
+    background: #F3E6DF;
+    color: black;
+    border: 1px solid #777;
+     border-radius: 20px;
+
+    font-family: "Inter", sans-serif;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+#contact-content a:hover {
+    background: white;
+}
+
+
+.impact-page {
+    grid-template-rows: 120px auto 75px;
+}
+
+
+/* Stories Introduction */
+
+#stories {
+    grid-column: 1/-1;
+    padding: 40px;
+}
+
+#stories > h1 {
+    font-family: "Inria Serif", serif;
+    font-size: 32pt;
+    text-align: center;
+}
+
+.stories-intro {
+    font-family: "Inter", sans-serif;
+    font-size: 14pt;
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+
+/* Individual Story */
+
+.story {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    align-items: center;
+    gap: 30px;
+
+    margin-bottom: 100px;
+    padding: 20px;
+}
+
+.story img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* Story Text */
+
+.story-content {
+    padding: 30px;
+}
+
+.story-content h2 {
+    font-family: "Inria Serif", serif;
+    font-size: 26pt;
+}
+
+.story-content h3 {
+    font-family: "Inria Serif", serif;
+    font-size: 16pt;
+    color: #888888;
+}
+
+.story-content p {
+    font-family: "Inter", sans-serif;
+    font-size: 13pt;
+    line-height: 1.9;
+}
+
+
+/* Story Quote */
+
+.story-content blockquote {
+    font-family: "Inria Serif", serif;
+    font-size: 17pt;
+    font-style: italic;
+
+    background: #E8C5C5;
+    padding: 20px;
+    margin: 30px 0;
+
+    border-left: 4px solid #C58E8E;
+}
+
+
+/* Story 2 */
+
+.story.reverse img {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.story.reverse .story-content {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+
+
+
+/* Tablet */
+@media only screen and (max-width:768px){
+
+    .grid-container{
+        grid-template-rows : auto 1fr 75px;
+    }
+
+    img{
+        max-width : 100%;
+    }
+
+    /* Header & navigation: logo stacks above the menu */
+
+    header{
+        flex-direction : column;
+        padding : 10px 0px;
+    }
+
+    .title{
+        position : static;
+        font-size : 20pt;
+        margin-bottom : 10px;
+    }
+
+    .title img{
+        height : 60px;
+    }
+
+    main{
+        padding : 30px;
+        min-height : auto;
+    }
+
+    /* Index: vision */
+
+    #vision{
+        padding : 20px;
+    }
+
+    #vision img{
+        min-width : 0px;
+    }
+
+    #vision-content{
+        padding : 20px;
+    }
+
+    #vision-content h2{
+        font-size : 22pt;
+    }
+
+    #vision-content p{
+        font-size : 16pt;
+    }
+
+    #Loan{
+        width : 240px;
+        height : 55px;
+        margin-top : 30px;
+    }
+
+    /* Index: mission, founder, Gao Zhan */
+
+    #使命{
+        gap : 20px;
+    }
+
+    #founder{
+        gap : 20px;
+    }
+
+    #founder-content{
+        padding : 15px;
+    }
+
+    #高战{
+        padding : 15px;
+    }
+
+    /* Loan page */
+
+    #loan-hero{
+        padding : 20px;
+    }
+
+    #loan-information{
+        padding : 20px;
+    }
+
+    #loan-information h1{
+        font-size : 24pt;
+    }
+
+    #loan-information div{
+        width : 40%;
+        margin : 10px;
+        padding : 15px;
+    }
+
+    #email{
+        padding : 20px;
+    }
+
+    #contact-us{
+        padding : 30px;
+    }
+
+    #contact-content h1{
+        font-size : 26pt;
+    }
+
+    #contact-content p{
+        font-size : 12pt;
+    }
+
+    /* Our Impact page */
+
+    #stories{
+        padding : 20px;
+    }
+
+    #stories > h1{
+        font-size : 28pt;
+    }
+
+    .story{
+        grid-template-columns : 1fr;
+        gap : 10px;
+        margin-bottom : 50px;
+    }
+
+    .story img{
+        height : 300px;
+    }
+
+    .story.reverse img,
+    .story.reverse .story-content{
+        grid-column : 1;
+        grid-row : auto;
+    }
+
+    .story-content{
+        padding : 15px;
+    }
+
+    .story-content h2{
+        font-size : 22pt;
+    }
+
+    .story-content p{
+        font-size : 12pt;
+    }
+
+    .story-content blockquote{
+        font-size : 15pt;
+    }
+
+}
+
+
+/* Mobile */
+@media only screen and (max-width:480px){
+
+    .grid-container{
+        grid-template-columns : 1fr;
+        grid-template-rows : auto auto 75px;
+    }
+
+    .title{
+        font-size : 16pt;
+    }
+
+    .title img{
+        height : 50px;
+    }
+
+    nav ul li{
+        min-width : 80px;
+        width : 80px;
+    }
+
+    nav ul li a:link{
+        font-size : 12pt;
+    }
+
+    footer ul li{
+        min-width : 80px;
+    }
+
+    main{
+        padding : 20px;
+    }
+
+    /* Index: vision */
+
+    #vision{
+        grid-template-columns : 1fr;
+    }
+
+    #vision-content{
+        padding : 10px;
+    }
+
+    #vision-content h2{
+        font-size : 20pt;
+    }
+
+    #vision-content p{
+        font-size : 13pt;
+    }
+
+    #Loan{
+        width : 90%;
+    }
+
+    /* Index: mission, founder, Gao Zhan */
+
+    #使命{
+        grid-template-columns : 1fr;
+    }
+
+    #text p{
+        width : 100%;
+    }
+
+    #mission-image{
+        margin-top : 20px;
+    }
+
+    #founder{
+        grid-template-columns : 1fr;
+    }
+
+    #founder-content{
+        padding : 10px;
+    }
+
+    #founder-himself{
+        margin-top : 20px;
+    }
+
+    #external-Links ul li{
+        margin : 15px;
+    }
+
+    #高战heself img{
+        width : 75%;
+    }
+
+    #高战{
+        padding : 10px;
+    }
+
+    /* Loan page */
+
+    #loan-hero{
+        grid-template-columns : 1fr;
+    }
+
+    #loan-information{
+        padding : 10px;
+    }
+
+    #loan-information h1{
+        font-size : 22pt;
+    }
+
+    #loan-information div{
+        display : block;
+        width : auto;
+        margin : 15px 0px;
+    }
+
+    #email{
+        grid-template-columns : 1fr;
+    }
+
+    #contact-us{
+        padding : 20px;
+    }
+
+    #contact-content h1{
+        font-size : 22pt;
+    }
+
+    #contact-content p{
+        font-size : 11pt;
+    }
+
+    /* Our Impact page */
+
+    #stories{
+        padding : 10px;
+    }
+
+    #stories > h1{
+        font-size : 24pt;
+    }
+
+    .stories-intro{
+        font-size : 12pt;
+        margin-bottom : 40px;
+    }
+
+    .story{
+        padding : 10px;
+        margin-bottom : 40px;
+    }
+
+    .story img{
+        height : 240px;
+    }
+
+    .story-content h2{
+        font-size : 20pt;
+    }
+
+    .story-content h3{
+        font-size : 13pt;
+    }
+
+    .story-content p{
+        font-size : 11pt;
+    }
+
+    .story-content blockquote{
+        font-size : 13pt;
+        padding : 15px;
+        margin : 20px 0px;
+    }
+
+}
